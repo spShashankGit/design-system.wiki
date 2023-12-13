@@ -1,5 +1,3 @@
-# Design Document
-
 ### Problem Statement
 I would like to create a NPM Package which will allow the developers to quickly rotate through multiple design system tokens without having to change to a new repository or installing the repository.
 
