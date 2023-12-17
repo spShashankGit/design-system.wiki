@@ -2,8 +2,8 @@
 I would like to create a NPM Package which will allow the developers to quickly rotate through multiple design system tokens without having to change to a new repository or installing the repository.
 
 ## What problem this design/solution address
-During design phase developers want to quick try out different design language and visually show to the decision makers which language suites best the need.
-Since there are many open to use design system libraries available at GitHub I would like to make the easily accessible inside the code so that users can actually mix and match tokens, fonts and other visual elements from different design systems.
+During design phase developers wants to quickly try out different design language and visually show to the decision makers which language suites best the need.
+Since there are many open to use design system libraries available at GitHub I would like to make use of those and create a node package which enables to access those tokens, fonts and other visual elements from different design systems into the code.
 
 ## Licence 
 Business friendly licence e.g. MIT licence design system repositories will be used and a comprehensive list of licence will be provided so that you do not have to go through the pain of sieving through the licence restriction. 
